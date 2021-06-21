@@ -1,8 +1,8 @@
 **Building**
 
-Use the config/kernel/linux-amlogic-s912-next.config file to configure the kernel. Build with:
+Build with:
 
-./compile.sh  BOARD=sunvellt95zplus BRANCH=edge RELEASE=sid BUILD_MINIMAL=no BUILD_DESKTOP=yes KERNEL_ONLY=no KERNEL_CONFIGURE=no DESKTOP_ENVIRONMENT=xfce DESKTOP_ENVIRONMENT_CONFIG_NAME=config_base DESKTOP_APPGROUPS_SELECTED="browsers editors email multimedia" COMPRESS_OUTPUTIMAGE=sha,gpg,img BUILD_KSRC=no WIREGUARD=no USE_CCACHE=yes EXPERT="yes"
+./compile.sh  BOARD=sunvellt95zplus BRANCH=edge RELEASE=sid BUILD_MINIMAL=no BUILD_DESKTOP=yes KERNEL_ONLY=no KERNEL_CONFIGURE=no DESKTOP_ENVIRONMENT=xfce DESKTOP_ENVIRONMENT_CONFIG_NAME=config_base DESKTOP_APPGROUPS_SELECTED="browsers editors email multimedia" COMPRESS_OUTPUTIMAGE=sha,gpg,img BUILD_KSRC=no USE_CCACHE=yes EXPERT="yes"
 
 **Updating the kernel**
 
